@@ -409,9 +409,14 @@ export function apiGet(listKey) {
       });
     }
     if (listKey === 'clients') {
-      return items.map(function (i) {
-        return clientFromSP(i.fields);
-      });
+      // Ignore les lignes SharePoint sans Titre (client vide = undefined)
+      return items
+        .map(function (i) {
+          return clientFromSP(i.fields);
+        })
+        .filter(function (c) {
+          return typeof c === 'string' && c.trim() !== '';
+        });
     }
     if (listKey === 'entries') {
       return items.map(function (i) {
