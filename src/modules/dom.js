@@ -28,6 +28,7 @@ export function fillSelect(select, items, options) {
     select.appendChild(ph);
   }
   items.forEach(function (item) {
+    if (item == null) return; // évite un crash si une valeur est vide
     var opt = document.createElement('option');
     if (typeof item === 'string') {
       opt.value = options.useValue ? item : item;
