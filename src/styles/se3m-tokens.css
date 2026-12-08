@@ -1,0 +1,28 @@
+/* Charte des outils SE3M – jetons CSS (v1, 08/12/2026)
+   Sources : « charte graphique.pptx » (/Dossier de l'équipe SE3M/Outils & Méthode/)
+   et couleurs du logo (Logo portrait SE3M 150x150.svg). */
+:root{
+  /* Marque */
+  --se3m-red:#E31B26;        /* rouge du logo (charte : #D4021D / E2001A, Pantone Red 032 C) */
+  --se3m-lime:#BACF18;       /* vert du logo : aplats, accents, bouton principal (texte encre) */
+  --se3m-green:#779824;      /* vert charte web (Pantone 370 C) : icônes, graphiques */
+  --se3m-green-dk:#4F6512;   /* vert lisible pour texte, liens, focus (contraste AA sur blanc) */
+  --se3m-grey:#7A7A7A;       /* gris charte (Cool Grey 7C) */
+  /* Neutres d'interface */
+  --se3m-ink:#1C2430;        /* texte principal, en-têtes de tableau, barre d'app */
+  --se3m-ink-2:#2A3340;
+  --se3m-muted:#525B67;      /* texte secondaire (AA) */
+  --se3m-line:#E3E7EC;
+  --se3m-bg:#F3F5F7;
+  --se3m-surface:#FFFFFF;
+  /* États */
+  --se3m-ok:#2F8A3A; --se3m-warn:#E08A00; --se3m-danger:#E31B26; --se3m-info:#2E6FE8;
+  /* Graphiques (ordre des séries) */
+  --se3m-c1:#2E6FE8; --se3m-c2:#BACF18; --se3m-c3:#F59E0B; --se3m-c4:#7A7A7A; --se3m-c5:#4AA3D8; --se3m-c6:#779824;
+  /* Forme */
+  --se3m-radius:10px; --se3m-radius-lg:14px;
+  --se3m-shadow:0 1px 2px rgba(0,0,0,.05),0 8px 24px rgba(0,0,0,.07);
+  --se3m-font:'Inter','Segoe UI',system-ui,-apple-system,sans-serif;
+  /* Verre (outils bureau uniquement) */
+  --se3m-glass:rgba(255,255,255,.62); --se3m-glass-edge:rgba(255,255,255,.85); --se3m-blur:18px;
+}

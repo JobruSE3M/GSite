@@ -1,0 +1,40 @@
+/* Habillage charte SE3M (v1, 08/12/2026) – chargé en dernier.
+   Mobile d'abord : surfaces pleines, contraste fort, pas de flou. */
+body{font-family:var(--se3m-font);background:var(--se3m-bg);color:var(--se3m-ink)}
+.app{background:var(--se3m-bg)}
+/* barre d'app : encre graphite + filet vert SE3M */
+.header{background:var(--se3m-ink)!important;border-bottom:3px solid var(--se3m-lime);min-height:56px}
+.header-logo{background:#fff;padding:3px}
+.header h1{font-weight:600;letter-spacing:-.01em}
+.header-btn,.header-btn-left{background:rgba(255,255,255,.12)}
+.header-btn:hover,.header-btn-left:hover{background:rgba(255,255,255,.22)}
+/* connexion */
+.login-screen{background:var(--se3m-ink)!important;position:relative;overflow:hidden}
+.login-screen::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(186,207,24,.18);filter:blur(90px);top:-200px;left:-160px;pointer-events:none}
+.login-box{border-radius:var(--se3m-radius-lg);position:relative}
+.login-box h2{color:var(--se3m-ink)}
+.login-box button{background:var(--se3m-lime)!important;color:var(--se3m-ink)!important;font-weight:600}
+/* menu principal */
+.menu-card{border:1px solid var(--se3m-line)!important;border-radius:var(--se3m-radius-lg)!important;box-shadow:0 1px 2px rgba(0,0,0,.04);transition:border-color .15s,box-shadow .15s}
+.menu-card:hover{border-color:var(--se3m-lime)!important;box-shadow:var(--se3m-shadow)}
+.menu-card .label{color:var(--se3m-ink)!important;font-size:14px}
+.menu-card .desc{color:var(--se3m-muted)!important;font-size:12px}
+/* boutons */
+.btn-primary,.modal-btn-save{background:var(--se3m-lime)!important;color:var(--se3m-ink)!important;font-weight:600}
+.btn-secondary,.modal-btn-cancel{background:#fff!important;color:var(--se3m-ink)!important;border:1px solid var(--se3m-line)!important}
+.btn-danger{background:var(--se3m-red)!important;color:#fff!important}
+.btn,.modal-btns button{border-radius:var(--se3m-radius)!important}
+/* champs */
+.form-group input,.form-group select,.form-group textarea,.history-filters select,.history-filters input[type="date"]{border:1px solid var(--se3m-line)!important;background:#fff!important;font-size:16px}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus,.history-filters select:focus,.history-filters input:focus,.login-box input:focus{border-color:var(--se3m-green-dk)!important;outline:2px solid rgba(186,207,24,.45)}
+.form-group label{color:var(--se3m-muted)}
+.switch input:checked+.slider{background:var(--se3m-green)!important}
+.type-card.selected{border-color:var(--se3m-green-dk)!important;background:#f2f8e0!important}
+.type-card .label{color:var(--se3m-ink)!important}
+/* tableaux */
+.history-table th,.planning-table th{background:var(--se3m-ink)!important}
+.history-table tr:hover{background:#f4f8e4!important}
+.history-container{border-color:var(--se3m-line)!important}
+.filter-reset{border-color:var(--se3m-red)!important;color:var(--se3m-red)!important}
+.modal-box{border-radius:var(--se3m-radius-lg)}
+.modal-box h3,.code-picker-box h4,.admin-section h3{color:var(--se3m-ink)!important}
